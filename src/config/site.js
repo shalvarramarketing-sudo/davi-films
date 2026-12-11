@@ -14,7 +14,7 @@ export const site = {
 
   // Endereço público do site depois de publicado (usado no botão "Compartilhar").
   // Deixe vazio para usar o endereço atual da página.
-  url: '',
+  url: 'https://davi-films.vercel.app',
 
   // Vídeo de destaque da abertura (sem som, em loop).
   // desktop = horizontal · mobile = vertical. Pode ser o mesmo arquivo.
